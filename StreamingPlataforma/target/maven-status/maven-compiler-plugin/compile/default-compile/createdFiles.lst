@@ -1,0 +1,17 @@
+StreamingPlataforma$HistorialProgreso.class
+StreamingPlataforma$SesionReproduccion$Builder.class
+StreamingPlataforma$AwsS3StorageLegado.class
+StreamingPlataforma$VideoItem.class
+StreamingPlataforma$CalidadAhorroDatos.class
+StreamingPlataforma$ComponenteMultimedia.class
+StreamingPlataforma$SesionReproduccion.class
+StreamingPlataforma$ReproductorContexto.class
+StreamingPlataforma$Playlist.class
+StreamingPlataforma$EstrategiaBitrate.class
+StreamingPlataforma$AlmacenamientoCloud.class
+StreamingPlataforma$Calidad4KUltra.class
+StreamingPlataforma$Calidad1080pHD.class
+StreamingPlataforma$CloudStorageAdapter.class
+StreamingPlataforma$MementoPosicion.class
+StreamingPlataforma.class
+StreamingPlataforma$CatalogoServicio.class
